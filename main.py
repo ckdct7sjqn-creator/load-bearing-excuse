@@ -2,7 +2,7 @@
 
 import os
 
-EXCUSE = "That 'temporary' retry wrapper now holds 14 services together and checkout waits on its lock, so pulling it wouldn't be cleanup — it would be a production outage with my name in the postmortem."
+EXCUSE = "The 'temporary' retry wrapper is the only code that can talk to our payment provider; pull it and production goes down before anyone can answer the question in its comment: 'why does this work?'"
 
 
 def main() -> None:
